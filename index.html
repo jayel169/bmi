@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header><p class="title">Calculate Your BMI</p></header>
+    <main>
+        <section class="form">
+            <form action="">
+                <label for="weight">Weight</label>
+            <input type="number" placeholder="enter your weight" class="weight"> <select name="unit-for-weight" id="weight-unit">
+                <option value="kg">kg</option>
+                <option value="lbs">lbs</option>
+            </select><br>
+            <label for="height">Height</label>
+            <input type="number" class="height" placeholder="Enter your height"> <select name="unit-for-height" id="height-unit">
+                <option value="m">meters</option>
+                <option value="cm">centimeters</option>
+            </select>
+            </form>
+            <section id="display">
+                <div><p class="error"></p></div>
+                <div><p class="bmi-calculated-info"></p></div>
+            </section>
+        </section>
+        <button id="calculate-btn">Calculate</button>
+        <button id="reset-btn">Reset</button>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
